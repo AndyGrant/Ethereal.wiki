@@ -1,6 +1,6 @@
 ### This page serves to document the source of various ideas in Ethereal.
 ***
-While many ideas are quite general and are in most engines, a few ideas are just too similar to not give credit.
+While many ideas are general and are in most engines, some are too similar to not give credit.
 
 If you see something in Ethereal that you believe should be listed here, contact me
 
@@ -45,4 +45,13 @@ Notes  : Apply a penalty when our opponent can advance a pawn and threaten one
          of our minor or major pieces. Currently, the only difference between 
          Ethereal and Stockfish here is that I won't allow double pawn moves 
          when the opponent can perform an enpass.
+```
+
+```
+Idea   : Threshold for King Safety
+Source : Stockfish by Marco Costalba, Joona Kiiski, Tord Romstad
+Notes  : Stockfish will enter King Safety when the number of attacking pieces
+         is at least one minus the number of enemy queens. Long ago I found elo
+         by counting a queen as two attackers, to allow King Safety to occur
+         more often. The Stockfish method however is more general.
 ```
