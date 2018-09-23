@@ -7,13 +7,19 @@ If you see something in Ethereal that you believe should be listed here, contact
 This list is a work in progress.
 
 ```
-Idea   : SMP Framework & Depth Skipping
+Idea   : SMP Framework
 Source : Demolito by Lucas Braesch
 Notes  : From just a pure stylistic approach, Ethereal matches the style and 
-         ideas behind the threading framework in Demolito. Furthermore, the
-         method of depth skipping for helper threads it the same.
+         ideas behind the threading framework in Demolito.
 ```
-
+```
+Idea   : SMP Depth Skipping
+Source : Laser by Jeffrey An, Michael An.
+Notes  : Laser has its own system similar to Stockfish, which applies a cycle
+         number to each thread, and skips depths based on a predefined pattern.
+         I swapped to this system not to gain elo, but to simplify the way the
+         depth skipping was currently being done.
+```
 ```
 Idea   : Bishop Rammed Pawns
 Source : Laser by Jeffrey An, Michael An.
